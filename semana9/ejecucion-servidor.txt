@@ -1,0 +1,21 @@
+Al ejecutar el comando node server.js, el servidor inicia correctamente y queda a la espera de solicitudes en el puerto 3000.
+
+En la terminal aparece el mensaje:
+Servidor ejecutándose en puerto 3000
+
+Para verificar su funcionamiento se utilizó el comando:
+curl http://localhost:3000
+obteniendo como respuesta:
+Servidor activo y funcionando
+
+Al consultar la ruta /estado mediante:
+curl http://localhost:3000/estado
+
+se obtuvo la siguiente respuesta:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
+
+Esto confirma que las rutas fueron configuradas correctamente y que el servidor responde a las solicitudes.
